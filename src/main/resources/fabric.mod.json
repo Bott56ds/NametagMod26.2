@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "customnametag",
+  "name": "Custom Nametag Mod",
+  "version": "${version}",
+  "gameVersion": ">=1.21.2",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.nametag.CustomNametagMod"
+    ]
+  },
+  "mixins": [
+    "customnametag.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": ">=1.21.2",
+    "fabric-api": "*"
+  }
+}
